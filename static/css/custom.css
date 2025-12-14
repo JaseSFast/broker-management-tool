@@ -1,0 +1,108 @@
+/* ================================
+  GLOBAL BRAND THEME
+  ================================ */
+:root {
+   --brand-primary: #304E4D;      
+   --brand-primary-dark: #243938; 
+   --brand-accent: #EDF5F4;       
+
+   --btn-simplafy-bg: #D2B589;
+   --btn-simplafy-text: #304E4D;
+   --btn-simplafy-hover-bg: #E4E8EE;
+}
+/* Body styling */
+body {
+   background-color: #f3f4f6;
+   font-family: "Inter", "Arial", system-ui, -apple-system, sans-serif;
+}
+/* ================================
+  NAVBAR BRANDING
+  ================================ */
+.navbar-custom {
+   background-color: var(--brand-primary) !important;
+   box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.navbar-brand {
+   font-weight: 600;
+   letter-spacing: 0.5px;
+}
+/* Logo size (safe defaults) */
+.navbar-brand img {
+   height: 32px;
+   width: auto;
+}
+/* ================================
+  BUTTON THEME
+  ================================ */
+.btn-brand {
+   background-color: var(--brand-primary);
+   color: #ffffff;
+   border-color: var(--brand-primary);
+}
+.btn-brand:hover {
+   background-color: var(--brand-primary-dark);
+   border-color: var(--brand-primary-dark);
+   color: #ffffff;
+}
+.btn-outline-brand {
+   color: var(--brand-primary);
+   border-color: var(--brand-primary);
+}
+.btn-outline-brand:hover {
+   background-color: var(--brand-primary);
+   color: #ffffff;
+}
+
+/* ================================
+  SIMPLAFY-STYLE BUTTON
+  ================================ */
+.btn-simplafy {
+   background-color: var(--btn-simplafy-bg);
+   color: var(--btn-simplafy-text);
+   border: none;
+   border-radius: 30px;
+   padding: 10px 28px;
+   font-weight: 600;
+   letter-spacing: 0.5px;
+   transition: background-color 0.3s ease;
+}
+.btn-simplafy:hover {
+   background-color: var(--btn-simplafy-hover-bg);
+   color: var(--btn-simplafy-text);
+}
+
+
+/* ================================
+  KPI CARD STYLING
+  ================================ */
+.cluster-card {
+   border-radius: 0.75rem;
+   height: 140px;
+   display: flex;
+   align-items: center;
+   border: none;
+   background: #E4E8EE;
+   box-shadow: 0 4px 10px rgba(15, 23, 42, 0.04);
+   transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.cluster-card:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+}
+.cluster-name {
+   font-weight: 600;
+   color: var(--brand-primary);
+}
+.cluster-count {
+   font-size: 2rem;
+   font-weight: 700;
+}
+/* ================================
+  TABLE THEMING
+  ================================ */
+.table thead.table-dark {
+   background-color: var(--brand-primary) !important;
+}
+.table-hover tbody tr:hover {
+   background-color: var(--brand-accent);
+}

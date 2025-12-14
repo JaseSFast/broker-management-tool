@@ -1,0 +1,15 @@
+# python
+__pycache__/
+*.pyc
+venv/
+
+# Database
+*.db
+*.sqlite
+
+#Data file
+*.csv
+
+#OS / Editor
+.DS_Store
+.vscode/
